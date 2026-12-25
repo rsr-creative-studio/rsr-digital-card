@@ -125,25 +125,33 @@ button {
 }
 
 /* ==========================================================================
-   DIGITAL VISITING CARD PAGE (index.html)
+   DIGITAL VISITING CARD PAGE (index.html) — MINIMAL BLACK & GOLD REDESIGN
+   Auto-balanced single-screen mobile layout + centred desktop card
    ========================================================================== */
+
+body.page-card {
+  background-color: #09090b;
+  background-image: radial-gradient(circle at 50% 0%, rgba(198, 164, 92, 0.10), transparent 55%);
+  overflow-x: hidden;
+}
 
 .card-shell {
   min-height: 100vh;
+  min-height: 100dvh;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  padding: 20px 14px 36px;
+  padding: clamp(12px, 3vh, 28px) clamp(14px, 4vw, 24px);
 }
 
 .visiting-card {
   width: 100%;
-  max-width: 440px;
-  background: linear-gradient(180deg, #1a1a20 0%, #141418 100%);
-  border: 1px solid var(--gold-border);
-  border-radius: var(--radius-lg);
-  box-shadow: var(--shadow-card);
+  max-width: 400px;
+  background: #121216;
+  border: 1px solid rgba(198, 164, 92, 0.32);
+  border-radius: 22px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55);
   overflow: hidden;
   position: relative;
 }
@@ -152,146 +160,86 @@ button {
   content: "";
   position: absolute;
   top: 0;
-  left: 0;
-  right: 0;
-  height: 3px;
-  background: linear-gradient(90deg, transparent, var(--gold-light), var(--gold), transparent);
+  left: 24px;
+  right: 24px;
+  height: 1.5px;
+  background: linear-gradient(90deg, transparent, var(--gold-light), transparent);
 }
 
-/* Brand Header */
+/* Minimal Brand Header */
 .card-header {
-  padding: 30px 24px 20px;
+  padding: clamp(22px, 4vh, 30px) clamp(18px, 5vw, 26px) clamp(16px, 2.8vh, 22px);
   text-align: center;
-  background: radial-gradient(circle at 50% 0%, rgba(198, 164, 92, 0.12), transparent 72%);
-  border-bottom: 1px solid var(--border-subtle);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
 }
 
 .brand-monogram {
-  width: 92px;
-  height: 92px;
-  margin: 0 auto 16px;
-  border-radius: 22px;
-  padding: 3px;
-  background: linear-gradient(135deg, var(--gold-light), var(--gold-dark));
-  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+  width: clamp(68px, 16vw, 82px);
+  height: clamp(68px, 16vw, 82px);
+  margin: 0 auto clamp(12px, 2.2vh, 16px);
+  border-radius: 18px;
+  padding: 2px;
+  background: linear-gradient(145deg, rgba(226, 199, 136, 0.7), rgba(154, 121, 56, 0.35));
 }
 
 .brand-monogram img {
   width: 100%;
   height: 100%;
-  border-radius: 19px;
+  border-radius: 16px;
   object-fit: cover;
-}
-
-.brand-eyebrow {
-  display: inline-block;
-  font-size: 11px;
-  font-weight: 600;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-  color: var(--gold-light);
-  margin-bottom: 6px;
 }
 
 .brand-title {
   margin: 0;
   font-family: var(--font-serif);
-  font-size: 24px;
+  font-size: clamp(20px, 5.2vw, 24px);
   font-weight: 700;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.06em;
   color: var(--text-primary);
-  line-height: 1.25;
+  line-height: 1.2;
 }
 
-.brand-tagline {
-  margin: 8px auto 0;
-  max-width: 320px;
-  font-size: 13.5px;
-  color: var(--text-secondary);
-  line-height: 1.5;
-}
-
-.brand-location-pill {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  margin-top: 14px;
-  padding: 5px 12px;
-  border-radius: var(--radius-pill);
-  background: rgba(255, 255, 255, 0.04);
-  border: 1px solid var(--border-subtle);
-  font-size: 12px;
-  color: var(--text-secondary);
-}
-
-.brand-location-pill svg {
-  width: 13px;
-  height: 13px;
-  color: var(--gold);
-  flex-shrink: 0;
-}
-
-/* Card Body */
-.card-body {
-  padding: 20px 20px 24px;
-}
-
-.card-intro {
-  margin: 0 0 18px;
-  padding: 14px 16px;
-  border-radius: var(--radius-md);
-  background: rgba(255, 255, 255, 0.025);
-  border: 1px solid var(--border-subtle);
-  font-size: 13.5px;
-  color: var(--text-secondary);
-  line-height: 1.6;
-}
-
-.card-intro strong {
-  color: var(--gold-light);
-  font-weight: 600;
-}
-
-/* Offer Strip */
-.offer-strip {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px;
-  margin-bottom: 18px;
-  padding: 12px 14px;
-  border-radius: var(--radius-md);
-  background: linear-gradient(135deg, rgba(198, 164, 92, 0.15), rgba(198, 164, 92, 0.05));
-  border: 1px solid var(--gold-border);
-}
-
-.offer-strip-label {
-  font-size: 11px;
-  text-transform: uppercase;
-  letter-spacing: 0.12em;
-  color: var(--gold-light);
-  font-weight: 600;
-}
-
-.offer-strip-title {
-  font-size: 14px;
-  font-weight: 600;
-  color: var(--text-primary);
-}
-
-.offer-strip-sub {
-  font-size: 12px;
-  color: var(--text-secondary);
-}
-
-/* Action Buttons Grid */
-.actions-section-label {
-  margin: 0 0 10px;
+.brand-descriptor {
+  margin: 6px 0 0;
   font-size: 11px;
   font-weight: 600;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: var(--text-muted);
+  color: var(--gold-light);
+}
+
+.brand-tagline {
+  margin: 10px auto 0;
+  max-width: 300px;
+  font-size: 13px;
+  color: var(--text-secondary);
+  line-height: 1.45;
+}
+
+.brand-location {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: 12px;
+  padding: 4px 11px;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(198, 164, 92, 0.2);
+  background: rgba(198, 164, 92, 0.06);
+  font-size: 11.5px;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+.brand-location svg {
+  width: 12px;
+  height: 12px;
+  color: var(--gold);
+  flex-shrink: 0;
+}
+
+/* Action Buttons Container */
+.card-body {
+  padding: clamp(16px, 3vh, 22px) clamp(16px, 4.5vw, 22px) clamp(18px, 3.2vh, 24px);
 }
 
 .primary-cta-row {
@@ -305,37 +253,37 @@ button {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 10px;
-  margin-bottom: 14px;
 }
 
 .action-btn {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 9px;
-  min-height: 48px;
-  padding: 11px 13px;
-  border-radius: var(--radius-sm);
-  border: 1px solid var(--border-subtle);
-  background: var(--bg-elevated);
+  gap: 8px;
+  min-height: 46px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  background: #19191f;
   color: var(--text-primary);
   font-size: 13px;
-  font-weight: 600;
-  letter-spacing: 0.02em;
-  transition: transform var(--transition), background var(--transition), border-color var(--transition), box-shadow var(--transition);
+  font-weight: 500;
+  letter-spacing: 0.015em;
+  transition: transform var(--transition), background var(--transition), border-color var(--transition);
   text-align: center;
+  white-space: nowrap;
 }
 
 .action-btn svg {
-  width: 17px;
-  height: 17px;
+  width: 16px;
+  height: 16px;
   flex-shrink: 0;
-  color: var(--gold-light);
+  color: var(--gold);
 }
 
 .action-btn:hover {
-  background: var(--bg-elevated-hover);
-  border-color: var(--gold-border);
+  background: #212129;
+  border-color: rgba(198, 164, 92, 0.38);
   transform: translateY(-1px);
 }
 
@@ -344,25 +292,26 @@ button {
 }
 
 .action-btn--gold {
-  background: linear-gradient(135deg, var(--gold-light) 0%, var(--gold) 60%, var(--gold-dark) 100%);
-  color: #14120d;
+  background: linear-gradient(135deg, #e2c788 0%, #c6a45c 65%, #a8863f 100%);
+  color: #11100c;
+  font-weight: 600;
   border-color: transparent;
-  box-shadow: 0 6px 20px rgba(198, 164, 92, 0.25);
 }
 
 .action-btn--gold svg {
-  color: #14120d;
+  color: #11100c;
 }
 
 .action-btn--gold:hover {
-  background: linear-gradient(135deg, #ebd49d 0%, #d2b169 60%, #a9863f 100%);
+  background: linear-gradient(135deg, #ebd49d 0%, #d1af67 65%, #b59247 100%);
   border-color: transparent;
 }
 
 .action-btn--whatsapp {
-  background: linear-gradient(135deg, #1d3627 0%, #16291e 100%);
-  border-color: rgba(37, 211, 102, 0.35);
-  color: #e8fff0;
+  background: #14241b;
+  border-color: rgba(37, 211, 102, 0.34);
+  color: #eafef1;
+  font-weight: 600;
 }
 
 .action-btn--whatsapp svg {
@@ -370,46 +319,22 @@ button {
 }
 
 .action-btn--whatsapp:hover {
-  background: linear-gradient(135deg, #234330 0%, #1a3324 100%);
-  border-color: rgba(37, 211, 102, 0.6);
-}
-
-.action-btn--full {
-  width: 100%;
-  margin-bottom: 10px;
+  background: #193023;
+  border-color: rgba(37, 211, 102, 0.58);
 }
 
 .action-btn--outline-gold {
   background: rgba(198, 164, 92, 0.08);
-  border-color: var(--gold-border);
+  border-color: rgba(198, 164, 92, 0.35);
+  color: var(--gold-light);
+}
+
+.action-btn--outline-gold svg {
   color: var(--gold-light);
 }
 
 .action-btn--outline-gold:hover {
   background: rgba(198, 164, 92, 0.16);
-}
-
-.action-btn--unavailable {
-  opacity: 0.62;
-  border-style: dashed;
-  border-color: rgba(255, 255, 255, 0.16);
-  background: rgba(255, 255, 255, 0.02);
-}
-
-.action-btn--unavailable .btn-sub-badge {
-  display: block;
-  font-size: 10px;
-  font-weight: 500;
-  color: var(--text-muted);
-  letter-spacing: 0.04em;
-}
-
-.btn-text-stack {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  line-height: 1.2;
-  text-align: left;
 }
 
 .action-btn--installed {
@@ -421,38 +346,26 @@ button {
   color: var(--success);
 }
 
-/* Services Mini Chips on Card */
-.card-services-preview {
-  margin-top: 16px;
-  padding-top: 16px;
-  border-top: 1px solid var(--border-subtle);
+.action-btn--full {
+  width: 100%;
 }
 
-.service-chips {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 7px;
-  list-style: none;
-  padding: 0;
-  margin: 0;
-}
-
-.service-chips li {
-  font-size: 12px;
-  color: var(--text-secondary);
-  background: rgba(255, 255, 255, 0.035);
-  border: 1px solid var(--border-subtle);
-  padding: 5px 10px;
-  border-radius: var(--radius-pill);
-}
-
-.card-footer {
-  padding: 14px 20px 18px;
-  text-align: center;
-  border-top: 1px solid var(--border-subtle);
-  background: rgba(0, 0, 0, 0.22);
-  font-size: 12px;
-  color: var(--text-muted);
+@media (max-height: 680px) {
+  .card-header {
+    padding: 16px 18px 12px;
+  }
+  .brand-monogram {
+    width: 62px;
+    height: 62px;
+    margin-bottom: 10px;
+  }
+  .card-body {
+    padding: 14px 16px 16px;
+  }
+  .action-btn {
+    min-height: 44px;
+    padding: 8px 10px;
+  }
 }
 
 /* ==========================================================================
