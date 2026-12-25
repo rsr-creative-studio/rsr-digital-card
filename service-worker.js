@@ -4,7 +4,7 @@
    Increment CACHE_VERSION whenever you deploy updated HTML/CSS/JS/assets.
    ========================================================================== */
 
-const CACHE_VERSION = "v1.0.1";
+const CACHE_VERSION = "v1.0.2";
 const CACHE_NAME = `rsr-studio-card-${CACHE_VERSION}`;
 
 // Relative to service worker scope (works at root OR /repo-name/ on GitHub Pages)
