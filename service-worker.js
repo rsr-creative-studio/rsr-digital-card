@@ -4,7 +4,7 @@
    Increment CACHE_VERSION whenever you deploy updated HTML/CSS/JS/assets.
    ========================================================================== */
 
-const CACHE_VERSION = "v1.0.0";
+const CACHE_VERSION = "v1.0.1";
 const CACHE_NAME = `rsr-studio-card-${CACHE_VERSION}`;
 
 // Relative to service worker scope (works at root OR /repo-name/ on GitHub Pages)
@@ -17,11 +17,11 @@ const CORE_ASSETS = [
   "./js/app.js",
   "./manifest.webmanifest",
   "./assets/logo-rsr.svg",
-  "./icons/favicon-32.png",
-  "./icons/apple-touch-icon.png",
-  "./icons/icon-192.png",
-  "./icons/icon-512.png",
-  "./icons/icon-maskable-512.png"
+  "./assets/favicon-32.png",
+  "./assets/apple-touch-icon.png",
+  "./assets/icon-192.png",
+  "./assets/icon-512.png",
+  "./assets/icon-maskable-512.png"
 ];
 
 // Install: pre-cache the application shell
