@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>RSR Creative Studio — Creative &amp; Promotional Content Studio</title>
+  <meta name="description" content="RSR Creative Studio helps local businesses stay visible on Instagram and WhatsApp with structured monthly promotional creatives, captions, digital business cards, and static business websites." />
+  <meta name="theme-color" content="#111113" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="RSR Studio" />
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./icons/favicon-32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <!-- Offline Status Banner -->
+  <div id="rsr-offline-banner" class="offline-banner is-hidden" role="status" aria-live="polite">
+    <span>Offline mode: Cached pages remain viewable offline. External links such as WhatsApp or Google Maps require an internet connection.</span>
+  </div>
+
+  <!-- Sticky Website Navigation -->
+  <header class="site-header">
+    <div class="container">
+      <nav class="nav-bar" aria-label="Main Website Navigation">
+        <a class="nav-brand" href="#home">
+          <img src="./assets/logo-rsr.svg" alt="RSR Creative Studio Logo" data-config-logo width="38" height="38" />
+          <span>
+            <span class="nav-brand-name">RSR CREATIVE STUDIO</span>
+            <span class="nav-brand-sub">Content &amp; Digital Presence</span>
+          </span>
+        </a>
+
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#packages">Packages</a></li>
+          <li><a href="#why-us">Why Choose Us</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <a class="btn-pill" data-action="card" href="./index.html" aria-label="Return to Digital Visiting Card">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+            <span>Back to Digital Card</span>
+          </a>
+
+          <button id="rsr-mobile-menu-toggle" type="button" class="mobile-menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="rsr-mobile-drawer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20" aria-hidden="true">
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </nav>
+    </div>
+
+    <div id="rsr-mobile-drawer" class="mobile-drawer is-hidden">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#services">Our Services</a></li>
+        <li><a href="#packages">Our Packages</a></li>
+        <li><a href="#why-us">Why Choose Us</a></li>
+        <li><a href="#contact">Contact Us</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. HOME / HERO SECTION -->
+    <section id="home" class="hero-section">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <span class="section-eyebrow">Creative and Promotional Content Studio</span>
+            <h1 class="hero-title">Helping Your Business Stay Visible, One Creative at a Time.</h1>
+            <p class="hero-lead">
+              RSR Creative Studio partners with local businesses to deliver consistent, well-crafted promotional creatives for Instagram and WhatsApp—paired with clean digital visiting cards and mobile-friendly business websites.
+            </p>
+            <div class="hero-cta-group">
+              <a class="btn-pill btn-pill--solid" data-action="whatsapp" target="_blank" rel="noopener noreferrer">
+                <span>Enquire on WhatsApp</span>
+              </a>
+              <a class="btn-pill" href="#packages">
+                <span>View Packages</span>
+              </a>
+              <a class="btn-pill" data-action="card" href="./index.html">
+                <span>Back to Digital Card</span>
+              </a>
+            </div>
+          </div>
+
+          <aside class="hero-summary-card" aria-label="Studio Snapshot">
+            <h2>Built for Local Business Consistency</h2>
+            <ul class="hero-summary-list">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Ready-to-post creatives sized specifically for Instagram Feed and WhatsApp Status.</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Clear monthly content calendar with structured weekly delivery batches.</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Accessible monthly plan starting at <strong>RSR Lite — ₹999/month</strong>, plus customised campaigns from <strong>₹3,999</strong>.</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Installable Digital Business Card Websites and clean static business sites.</span>
+              </li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT US -->
+    <section id="about" class="site-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">About Us</span>
+          <h2 class="section-title">Clear Visual Communication for Everyday Local Businesses</h2>
+          <p class="section-subtitle">
+            Most local business owners are busy serving customers—leaving social media updates rushed, irregular, or postponed. RSR Creative Studio exists to remove that friction with dependable, organised creative production.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="info-card">
+            <h3>Our Purpose</h3>
+            <p>
+              We help cafés, bakeries, salons, boutiques, clinics, fitness studios, and local retail businesses communicate their offerings clearly and professionally—without the complexity or high retainers of traditional agencies.
+            </p>
+          </div>
+          <div class="info-card">
+            <h3>How We Support Consistency</h3>
+            <p>
+              Every month is planned around your business calendar, seasonal promotions, and everyday products or services. Instead of scrambling for last-minute posts, you receive ready-to-share creative batches delivered every week alongside tailored captions.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. OUR SERVICES (All 8 Detailed Services A–H) -->
+    <section id="services" class="site-section site-section--light">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Our Services</span>
+          <h2 class="section-title">Focused Creative &amp; Digital Presence Services</h2>
+          <p class="section-subtitle">
+            Each service is designed to give your business clear, practical promotional material that is easy to share with existing and prospective customers.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <span class="service-index">A</span>
+            <h3>Promotional Social Media Creatives</h3>
+            <p>Custom-designed static graphics highlighting your products, services, seasonal offers, and store announcements with clean typography and cohesive visual presentation.</p>
+          </article>
+
+          <article class="service-card">
+            <span class="service-index">B</span>
+            <h3>Instagram Feed Designs</h3>
+            <p>Visuals crafted specifically for Instagram Feed proportions (4:5 portrait) so your profile looks organised, readable, and visually consistent to visitors browsing your page.</p>
+          </article>
+
+          <article class="service-card">
+            <span class="service-index">C</span>
+            <h3>WhatsApp Status Designs</h3>
+            <p>Full-screen vertical adaptations (9:16) tailored for WhatsApp Status and direct broadcasts, helping you stay top-of-mind with customers who already have your number saved.</p>
+          </article>
+
+          <article class="service-card">
+            <span class="service-index">D</span>
+            <h3>Promotional Captions</h3>
+            <p>Clear, natural, business-appropriate captions written to accompany each creative concept—saving you time while keeping your tone authentic and easy to understand.</p>
+          </article>
+
+          <article class="service-card">
+            <span class="service-index">E</span>
+            <h3>Monthly Content Planning</h3>
+            <p>A structured monthly content calendar mapping out upcoming themes, offers, and weekly creative topics in advance so your promotions stay steady all month.</p>
+          </article>
+
+          <article class="service-card">
+            <span class="service-index">F</span>
+            <h3>Customised Promotional Campaigns</h3>
+            <p>Tailored multi-creative promotional suites for major launches, festive seasons, store openings, or special events—scoped individually around your business needs.</p>
+          </article>
+
+          <article class="service-card">
+            <span class="service-index">G</span>
+            <h3>Digital Visiting Card Websites</h3>
+            <p>Mobile-first, shareable, and installable digital business cards featuring one-tap Call, WhatsApp, Email, Directions, Social Links, and Share buttons—just like this card.</p>
+          </article>
+
+          <article class="service-card">
+            <span class="service-index">H</span>
+            <h3>Static Business Websites</h3>
+            <p>Fast-loading, mobile-friendly static websites that present your business story, services, packages, and direct contact details clearly without ongoing server complexity.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. OUR PACKAGES -->
+    <section id="packages" class="site-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Our Packages</span>
+          <h2 class="section-title">Simple, Transparent Pricing</h2>
+          <p class="section-subtitle">
+            Choose our structured monthly creative package for steady visibility, or enquire about a customised plan built around a specific campaign or launch.
+          </p>
+        </div>
+
+        <div class="packages-grid">
+          <!-- RSR LITE -->
+          <article class="package-card package-card--featured">
+            <div>
+              <span class="package-badge">Monthly Package</span>
+              <h3 class="package-name">RSR LITE</h3>
+              <p class="package-price">₹999 <span>/ month</span></p>
+              <ul class="package-features">
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>8 unique promotional creative concepts</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>16 final creative files (Instagram Feed &amp; WhatsApp Status adaptations)</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>8 tailored promotional captions</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Monthly content calendar</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Four structured weekly delivery batches</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Digital Visiting Card Website included for active subscribers</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="package-actions">
+              <a class="btn-pill btn-pill--solid" data-action="whatsapp" data-wa-message="Hello RSR Creative Studio! I would like to enquire about the RSR Lite (₹999/month) package." target="_blank" rel="noopener noreferrer">
+                <span>Enquire on WhatsApp</span>
+              </a>
+              <a class="btn-pill" data-action="lite-form" target="_blank" rel="noopener noreferrer">
+                <span>Apply via Form</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- CUSTOMISED PLANS -->
+          <article class="package-card">
+            <div>
+              <span class="package-badge">Bespoke Scope</span>
+              <h3 class="package-name">Customised Plans</h3>
+              <p class="package-price">Starting at ₹3,999</p>
+              <ul class="package-features">
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Individually scoped promotional campaigns for festive drops, launches, or events</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Customised static business website or enhanced digital card requirements</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Higher-volume creative sets with agreed timelines and clear deliverables</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Direct scope discussion before any work begins</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="package-actions">
+              <a class="btn-pill btn-pill--solid" data-action="whatsapp" data-wa-message="Hello RSR Creative Studio! I would like to discuss a Customised Plan (starting at ₹3,999) for my business." target="_blank" rel="noopener noreferrer">
+                <span>Enquire on WhatsApp</span>
+              </a>
+              <a class="btn-pill" data-action="pro-form" target="_blank" rel="noopener noreferrer">
+                <span>Submit Campaign Brief</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. WHY CHOOSE US -->
+    <section id="why-us" class="site-section site-section--light">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Why Choose Us</span>
+          <h2 class="section-title">Dependable Process, Built Around Your Schedule</h2>
+          <p class="section-subtitle">
+            We focus on practical execution and clean presentation—making it straightforward to keep your business visible week after week.
+          </p>
+        </div>
+
+        <div class="reasons-grid">
+          <div class="reason-item">
+            <div class="reason-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+            </div>
+            <div>
+              <h3>Consistent Promotional Content</h3>
+              <p>Maintain a steady presence across Instagram and WhatsApp without gaps or rushed last-minute posts.</p>
+            </div>
+          </div>
+
+          <div class="reason-item">
+            <div class="reason-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
+            </div>
+            <div>
+              <h3>Organised Weekly Delivery</h3>
+              <p>Receive creatives in four neat weekly batches so posting stays manageable alongside daily business operations.</p>
+            </div>
+          </div>
+
+          <div class="reason-item">
+            <div class="reason-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg>
+            </div>
+            <div>
+              <h3>Customised Business-Focused Designs</h3>
+              <p>Every creative is tailored to your actual services, offers, and local audience—not generic filler quotes.</p>
+            </div>
+          </div>
+
+          <div class="reason-item">
+            <div class="reason-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+            </div>
+            <div>
+              <h3>Clear Communication</h3>
+              <p>Straightforward scope, transparent pricing, and direct WhatsApp coordination with no confusing jargon.</p>
+            </div>
+          </div>
+
+          <div class="reason-item">
+            <div class="reason-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+            </div>
+            <div>
+              <h3>Structured Production Workflow</h3>
+              <p>A repeatable monthly calendar, caption pairing, and dual-format delivery keep your marketing organised.</p>
+            </div>
+          </div>
+
+          <div class="reason-item">
+            <div class="reason-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+            </div>
+            <div>
+              <h3>One Place for Creatives &amp; Digital Presence</h3>
+              <p>Pair your monthly promotional creatives with a clean Digital Business Card and static website under one roof.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. CONTACT US -->
+    <section id="contact" class="site-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Contact Us</span>
+          <h2 class="section-title">Connect with RSR Creative Studio</h2>
+          <p class="section-subtitle">
+            Reach out directly by phone, WhatsApp, or email to discuss monthly creatives, a customised campaign, or a Digital Visiting Card for your business.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <a class="contact-tile" data-action="call" href="tel:+919815963771">
+            <div class="contact-tile-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            </div>
+            <div>
+              <span class="contact-tile-label">Business Phone</span>
+              <span class="contact-tile-value" data-config-text="phoneDisplay">+91 98159 63771</span>
+            </div>
+          </a>
+
+          <a class="contact-tile" data-action="whatsapp" target="_blank" rel="noopener noreferrer">
+            <div class="contact-tile-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+            </div>
+            <div>
+              <span class="contact-tile-label">WhatsApp</span>
+              <span class="contact-tile-value" data-config-text="phoneDisplay">+91 98159 63771</span>
+            </div>
+          </a>
+
+          <a class="contact-tile" data-action="email" href="mailto:thersrstudio@gmail.com?subject=Enquiry%20for%20RSR%20Creative%20Studio%20Services">
+            <div class="contact-tile-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+            </div>
+            <div>
+              <span class="contact-tile-label">Email</span>
+              <span class="contact-tile-value" data-config-text="email">thersrstudio@gmail.com</span>
+            </div>
+          </a>
+
+          <a class="contact-tile" data-action="directions" target="_blank" rel="noopener noreferrer">
+            <div class="contact-tile-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            </div>
+            <div>
+              <span class="contact-tile-label">Business Location</span>
+              <span class="contact-tile-value" data-config-text="addressDisplay">Borivali &amp; Western Suburbs, Mumbai, Maharashtra, India</span>
+              <span class="btn-sub-badge"></span>
+            </div>
+          </a>
+
+          <a class="contact-tile" data-action="instagram" target="_blank" rel="noopener noreferrer">
+            <div class="contact-tile-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+            </div>
+            <div>
+              <span class="contact-tile-label">Instagram</span>
+              <span class="contact-tile-value" data-contact-ig>Coming Soon</span>
+              <span class="btn-sub-badge"></span>
+            </div>
+          </a>
+
+          <a class="contact-tile" data-action="facebook" target="_blank" rel="noopener noreferrer">
+            <div class="contact-tile-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+            </div>
+            <div>
+              <span class="contact-tile-label">Facebook</span>
+              <span class="contact-tile-value" data-contact-fb>Coming Soon</span>
+              <span class="btn-sub-badge"></span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 7. FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="nav-brand" style="margin-bottom: 10px;">
+            <img src="./assets/logo-rsr.svg" alt="RSR Creative Studio Logo" data-config-logo width="36" height="36" />
+            <span class="nav-brand-name">RSR CREATIVE STUDIO</span>
+          </div>
+          <p style="margin: 0; font-size: 13.5px; color: var(--text-muted);" data-config-text="tagline">
+            Helping Your Business Stay Visible, One Creative at a Time.
+          </p>
+        </div>
+
+        <div>
+          <p class="actions-section-label">Quick Navigation</p>
+          <ul class="footer-links">
+            <li><a data-action="card" href="./index.html">Digital Card</a></li>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#packages">Packages</a></li>
+            <li><a href="#why-us">Why Choose Us</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="actions-section-label">Direct Shortcuts</p>
+          <ul class="footer-links">
+            <li><a data-action="call" href="tel:+919815963771">Call Now</a></li>
+            <li><a data-action="whatsapp" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+            <li><a data-action="email" href="mailto:thersrstudio@gmail.com">Email</a></li>
+            <li><button type="button" class="btn-pill" data-action="share" style="padding: 6px 12px; font-size: 12px;">Share Card</button></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span data-current-year>2026</span> RSR Creative Studio. All rights reserved.</span>
+        <span>Mumbai, Maharashtra, India</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal & Toast (shared with Digital Card) -->
+  <div id="rsr-modal-backdrop" class="modal-backdrop is-hidden" role="dialog" aria-modal="true" aria-labelledby="rsr-modal-title" aria-hidden="true">
+    <div class="modal-sheet">
+      <div class="modal-header">
+        <h2 id="rsr-modal-title" class="modal-title">Share</h2>
+        <button id="rsr-modal-close" type="button" class="modal-close" aria-label="Close dialog">&times;</button>
+      </div>
+      <div id="rsr-modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <div id="rsr-toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="./js/config.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>

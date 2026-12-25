@@ -1,0 +1,34 @@
+{
+  "id": "./index.html",
+  "name": "RSR Creative Studio",
+  "short_name": "RSR Studio",
+  "description": "Digital Business Visiting Card & Studio Website for RSR Creative Studio — Helping Your Business Stay Visible, One Creative at a Time.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#111113",
+  "theme_color": "#111113",
+  "lang": "en-IN",
+  "categories": ["business", "marketing", "design"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
