@@ -5,23 +5,22 @@
 
    IMPORTANT:
    - Leave any unconfigured URL as an empty string "" — never put fake links.
-   - When a link is empty "", the UI automatically prevents dead links by
-     either displaying a clean "Coming Soon" state or hiding the button
-     (controlled by `hideUnconfiguredButtons`).
+   - Because hideUnconfiguredButtons is true, any button whose URL is empty ""
+     is automatically hidden so zero non-functional or "Coming Soon" buttons
+     ever appear on the card.
    ========================================================================== */
 
 window.RSR_CONFIG = {
   // 1. Core Brand Identity
   brandName: "RSR CREATIVE STUDIO",
   shortName: "RSR Studio",
-  businessType: "Creative and Promotional Content Studio",
+  businessType: "Creative & Promotional Content Studio",
   proprietor: "Rupak Kumar",
   tagline: "Helping Your Business Stay Visible, One Creative at a Time.",
   description:
     "A creative and promotional content studio helping local businesses stay consistently visible on Instagram and WhatsApp through structured monthly designs, promotional captions, and mobile-first digital business cards.",
 
   // 2. Verified Contact Information
-  // Phone in display format and E.164 tel: format
   phoneDisplay: "+91 98159 63771",
   phoneTel: "+919815963771",
 
@@ -34,44 +33,41 @@ window.RSR_CONFIG = {
   email: "thersrstudio@gmail.com",
   emailSubject: "Enquiry for RSR Creative Studio Services",
 
-  // 3. Location & Google Maps (CONFIGURE YOUR EXACT ADDRESS / MAPS LINK BELOW)
-  // Service area is shown for context; paste your exact Google Maps share URL
-  // (e.g. "https://maps.google.com/?q=19.2307,72.8567" or your Google Business
-  // Profile link) once ready. Leave mapsUrl as "" until verified.
+  // 3. Location & Google Maps
+  // Compact label for the Digital Visiting Card; full service area for website.html
+  cardLocationLabel: "Mumbai, Maharashtra",
   addressDisplay: "Borivali & Western Suburbs, Mumbai, Maharashtra, India",
-  mapsUrl: "", // PLACEHOLDER: Paste your verified Google Maps URL or coordinates link here
+  mapsUrl: "", // Add your verified Google Maps URL here to automatically enable GET DIRECTIONS
 
-  // 4. Social Profiles & External Links (CONFIGURE WHEN READY)
-  // Leave as "" if not yet active — no dead links will ever be rendered.
-  instagramUrl: "", // PLACEHOLDER: e.g. "https://www.instagram.com/yourhandle/"
-  instagramHandle: "", // PLACEHOLDER: e.g. "@yourhandle"
-  facebookUrl: "", // PLACEHOLDER: e.g. "https://www.facebook.com/yourpage/"
-  facebookLabel: "", // PLACEHOLDER: e.g. "RSR Creative Studio"
+  // 4. Social Profiles & External Links
+  // Add valid official URLs here to automatically enable INSTAGRAM / FACEBOOK buttons
+  instagramUrl: "",
+  instagramHandle: "",
+  facebookUrl: "",
+  facebookLabel: "",
 
-  // Optional verified enquiry forms (used as secondary links on website.html)
+  // Verified enquiry forms (used on website.html)
   liteFormUrl: "https://forms.gle/NvLtw2SfBDTrWcH5A",
   proFormUrl: "https://forms.gle/eUiwMYC9Jpc1gE168",
 
-  // 5. Internal & Canonical Website Routes (Relative for GitHub Pages)
+  // 5. Internal & Canonical Routes (Relative for GitHub Pages)
   websitePath: "./website.html",
   servicesPath: "./website.html#services",
   cardPath: "./index.html",
-  // Optional canonical public URL used when sharing; leave "" to auto-use current page URL
   canonicalCardUrl: "",
 
-  // 6. Visual Brand Tokens (Synced with CSS custom properties)
+  // 6. Visual Brand Tokens
   logoPath: "./assets/logo-rsr.svg",
   colors: {
-    primaryBg: "#111113",
-    surfaceDark: "#1B1B1F",
+    primaryBg: "#0A0A0C",
+    surfaceDark: "#141418",
     accentGold: "#C6A45C",
     accentGoldLight: "#E2C788",
     creamText: "#F3EBD9",
     lightSurface: "#FAF8F4"
   },
 
-  // 7. Unconfigured Button Behaviour
-  // false = show button with a clearly labelled "Coming Soon" disabled-style state
-  // true  = completely hide buttons whose URL is empty ""
-  hideUnconfiguredButtons: false
+  // 7. Strict Functional Button Rule
+  // true = automatically hide any button whose URL is empty "" (no dead / Coming Soon buttons)
+  hideUnconfiguredButtons: true
 };

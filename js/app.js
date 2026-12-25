@@ -310,10 +310,10 @@
       const label = btn.querySelector("[data-install-label]");
       if (installed) {
         btn.classList.add("action-btn--installed");
-        if (label) label.textContent = "APP INSTALLED";
+        if (label) label.textContent = "Installed";
       } else {
         btn.classList.remove("action-btn--installed");
-        if (label) label.textContent = "ADD TO HOME SCREEN";
+        if (label) label.textContent = "Install App";
       }
     });
   }
@@ -453,6 +453,50 @@
     });
   }
 
+  /* ---------- Save Contact (vCard 3.0 .vcf Download) ---------- */
+  function buildVCardContent() {
+    const brand = (cfg.brandName || "RSR Creative Studio").trim();
+    const person = (cfg.proprietor || "Rupak Kumar").trim();
+    const tel = (cfg.phoneTel || "+919815963771").trim();
+    const email = (cfg.email || "thersrstudio@gmail.com").trim();
+    const location = (cfg.cardLocationLabel || cfg.addressDisplay || "Mumbai, Maharashtra").trim();
+    const url = getShareUrl();
+    const note = (cfg.tagline || "Creative & Promotional Content Studio").trim();
+
+    return [
+      "BEGIN:VCARD",
+      "VERSION:3.0",
+      `FN:${brand}`,
+      `ORG:${brand}`,
+      `N:${person};;;;`,
+      `TITLE:${cfg.businessType || "Creative & Promotional Content Studio"}`,
+      `TEL;TYPE=WORK,VOICE,CELL:${tel}`,
+      `EMAIL;TYPE=INTERNET,WORK:${email}`,
+      `ADR;TYPE=WORK:;;${location};;;;India`,
+      `URL:${url}`,
+      `NOTE:${note}`,
+      "END:VCARD"
+    ].join("\r\n");
+  }
+
+  function handleSaveContactClick() {
+    try {
+      const vcf = buildVCardContent();
+      const blob = new Blob([vcf], { type: "text/vcard;charset=utf-8" });
+      const blobUrl = URL.createObjectURL(blob);
+      const link = document.createElement("a");
+      link.href = blobUrl;
+      link.download = "RSR_Creative_Studio.vcf";
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+      window.setTimeout(() => URL.revokeObjectURL(blobUrl), 2500);
+      showToast("Contact card (.vcf) downloaded — open to save.");
+    } catch {
+      showToast("Unable to download contact file on this browser.");
+    }
+  }
+
   /* ---------- Bootstrap ---------- */
   document.addEventListener("DOMContentLoaded", () => {
     hydrateConfig();
@@ -467,6 +511,10 @@
 
     document.querySelectorAll("[data-action='install']").forEach((btn) => {
       btn.addEventListener("click", handleInstallClick);
+    });
+
+    document.querySelectorAll("[data-action='save-contact']").forEach((btn) => {
+      btn.addEventListener("click", handleSaveContactClick);
     });
   });
 })();
